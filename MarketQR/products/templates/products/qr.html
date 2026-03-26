@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ product.name }}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header text-center bg-primary text-white">
+                    <h3 class="mb-0">{{ product.name }}</h3>
+                </div>
+                <div class="card-body text-center">
+                    <p class="text-muted">{{ product.description }}</p>
+                    <h4 class="text-success mb-4">Price: ${{ product.price }}</h4>
+                    <h5>Scan QR for this product:</h5>
+                    <img src="data:image/png;base64,{{ qr_code }}" class="img-fluid my-3" alt="QR Code">
+                    <p class="text-secondary">Scan this QR code to view the product page.</p>
+                </div>
+                <div class="card-footer text-center">
+                    <small class="text-muted">Market QR Project - Django</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
